@@ -1,0 +1,383 @@
+{
+  "site": {
+    "title": "VistaStay Hotels & Resorts | Experience Pure Paradise",
+    "description": "Unwind in elegance, embrace tranquility, and create unforgettable memories at VistaStay Luxury Hotel & Resort.",
+    "brandName": "VistaStay",
+    "brandTagline": "HOTELS & RESORTS",
+    "logo": {
+      "src": "/logo.webp",
+      "alt": "VistaStay Hotels & Resorts"
+    },
+    "decorations": {
+      "leafLeft": "/leaf-left.webp",
+      "leafRight": "/leaf-right.webp"
+    }
+  },
+  "header": {
+    "navLinks": [
+      { "label": "Home", "href": "#home" },
+      { "label": "About", "href": "#about" },
+      { "label": "Rooms", "href": "#rooms" },
+      { "label": "Amenities", "href": "#amenities" },
+      { "label": "Dining", "href": "#dining" },
+      { "label": "FAQ", "href": "#faq" }
+    ],
+    "ctaButton": {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  },
+  "hero": {
+    "eyebrow": "LUXURY HOTEL & RESORT",
+    "titlePrefix": "Experience",
+    "titleHighlight": "Pure Paradise",
+    "subtitle": "Unwind in elegance, embrace tranquility, and create unforgettable memories.",
+    "backgroundImage": "/hero.webp",
+    "backgroundAlt": "VistaStay luxury beachfront resort pool at sunset",
+    "primaryCta": {
+      "label": "Book Your Stay",
+      "href": "#book"
+    },
+    "secondaryCta": {
+      "label": "Explore Resort",
+      "href": "#about"
+    }
+  },
+  "about": {
+    "eyebrow": "ABOUT VISTASTAY",
+    "title": "A Luxurious Retreat for Every Traveler",
+    "description": "Discover a perfect blend of luxury, comfort and natural beauty. Our resort offers a serene escape with premium amenities and world-class hospitality.",
+    "cta": {
+      "label": "Know More",
+      "href": "#amenities"
+    },
+    "highlights": [
+      "Private infinity pool overlooking lush tropical gardens",
+      "24/7 personalized concierge & butler service",
+      "Award-winning holistic spa and wellness sanctuary"
+    ],
+    "images": {
+      "main": {
+        "src": "/about-1.webp",
+        "alt": "VistaStay resort infinity pool illuminated at twilight"
+      },
+      "topRight": {
+        "src": "/about-2.webp",
+        "alt": "Luxury bedroom suite with warm ambient lighting"
+      },
+      "bottomRight": {
+        "src": "/about-3.webp",
+        "alt": "Tranquil garden gazebo surrounded by tropical palms"
+      }
+    }
+  },
+  "rooms": {
+    "eyebrow": "OUR ROOMS",
+    "title": "Stay in Style & Comfort",
+    "subtitle": "Choose from our thoughtfully designed rooms and suites.",
+    "items": [
+      {
+        "id": "deluxe-room",
+        "name": "Deluxe Room",
+        "guests": "2 Guests",
+        "size": "32 m²",
+        "pricePerNight": "$280",
+        "description": "Elegantly appointed sanctuary featuring warm timber accents, plush king bedding, and a private garden terrace.",
+        "features": ["King-size bed", "Private balcony", "Rain shower", "High-speed Wi-Fi"],
+        "image": "/room-1.webp",
+        "alt": "Deluxe Room interior with warm lighting and king bed"
+      },
+      {
+        "id": "superior-room",
+        "name": "Superior Room",
+        "guests": "2 Guests",
+        "size": "38 m²",
+        "pricePerNight": "$340",
+        "description": "Spacious sunlit retreat with panoramic resort views, curated seating lounge, and artisanal bath amenities.",
+        "features": ["Panoramic view", "Lounge area", "Soaking tub", "Espresso bar"],
+        "image": "/room-2.webp",
+        "alt": "Superior Room with sunlit windows and seating lounge"
+      },
+      {
+        "id": "premium-room",
+        "name": "Premium Room",
+        "guests": "3 Guests",
+        "size": "45 m²",
+        "pricePerNight": "$420",
+        "description": "Refined coastal luxury with an expansive terrace, daybed lounge, and direct access to the pool promenade.",
+        "features": ["Poolside access", "Daybed lounge", "Dual vanity", "Complimentary breakfast"],
+        "image": "/room-3.webp",
+        "alt": "Premium Room with expansive terrace and plush bedding"
+      },
+      {
+        "id": "luxury-suite",
+        "name": "Luxury Suite",
+        "guests": "4 Guests",
+        "size": "75 m²",
+        "pricePerNight": "$680",
+        "description": "Our signature suite with separate living parlor, private dining space, marble spa bath, and dedicated butler service.",
+        "features": ["Separate living room", "Dedicated butler", "Private terrace", "Airport transfer"],
+        "image": "/room-4.webp",
+        "alt": "Luxury Suite with spacious living area and golden accents"
+      }
+    ]
+  },
+  "amenities": {
+    "eyebrow": "AMENITIES & FACILITIES",
+    "title": "World-Class Amenities",
+    "description": "Enjoy a wide range of premium amenities designed for your ultimate comfort.",
+    "cta": {
+      "label": "Explore All",
+      "href": "#why-choose-us"
+    },
+    "items": [
+      {
+        "id": "swimming-pool",
+        "name": "Swimming Pool",
+        "icon": "pool",
+        "description": "Temperature-controlled infinity pool with poolside cabanas."
+      },
+      {
+        "id": "spa-wellness",
+        "name": "Spa & Wellness",
+        "icon": "spa",
+        "description": "Holistic massages, herbal steam rooms, and revitalizing rituals."
+      },
+      {
+        "id": "fitness-center",
+        "name": "Fitness Center",
+        "icon": "fitness",
+        "description": "24/7 studio equipped with modern cardio and strength machines."
+      },
+      {
+        "id": "free-wifi",
+        "name": "Free Wi-Fi",
+        "icon": "wifi",
+        "description": "Seamless high-speed fiber connectivity across the entire resort."
+      },
+      {
+        "id": "parking",
+        "name": "Parking",
+        "icon": "parking",
+        "description": "Complimentary valet and secure covered guest parking."
+      }
+    ]
+  },
+  "dining": {
+    "eyebrow": "OUR RESTAURANT",
+    "title": "Multi-Cuisine Dining Experience",
+    "description": "Savor exquisite flavors from around the world at our signature restaurant.",
+    "cta": {
+      "label": "Dine With Us",
+      "href": "#dining-modal"
+    },
+    "image": {
+      "src": "/rest.webp",
+      "alt": "VistaStay signature restaurant dining hall with chandeliers and white linens"
+    },
+    "highlights": [
+      {
+        "name": "The Golden Lotus",
+        "hours": "7:00 AM – 11:00 PM",
+        "cuisine": "International & Coastal Fine Dining"
+      },
+      {
+        "name": "Veranda Pool Bar",
+        "hours": "10:00 AM – 10:00 PM",
+        "cuisine": "Artisanal Cocktails & Wood-Fired Tapas"
+      },
+      {
+        "name": "Private Beach Pavilion",
+        "hours": "By Reservation",
+        "cuisine": "Curated 5-Course Chef's Tasting Menu"
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "eyebrow": "WHY CHOOSE VISTASTAY",
+    "title": "Your Perfect Getaway Awaits",
+    "items": [
+      {
+        "id": "premium-comfort",
+        "title": "Premium Comfort",
+        "icon": "diamond",
+        "description": "Bespoke interiors and plush bedding crafted for deep rest."
+      },
+      {
+        "id": "exceptional-dining",
+        "title": "Exceptional Dining",
+        "icon": "dining",
+        "description": "Farm-to-table global cuisine curated by master chefs."
+      },
+      {
+        "id": "unmatched-hospitality",
+        "title": "Unmatched Hospitality",
+        "icon": "star",
+        "description": "Attentive, warm service tailored to every guest's wish."
+      },
+      {
+        "id": "nature-retreat",
+        "title": "Nature Retreat",
+        "icon": "leaf",
+        "description": "Surrounded by serene tropical palms and ocean breezes."
+      }
+    ],
+    "image": {
+      "src": "/why-choose-us.webp",
+      "alt": "Private wooden poolside cabana surrounded by palm trees"
+    }
+  },
+  "testimonials": {
+    "eyebrow": "GUEST REVIEWS",
+    "title": "What Our Guests Say",
+    "items": [
+      {
+        "id": "sarah-mitchell",
+        "quote": "An unforgettable stay! The resort exceeded all our expectations.",
+        "author": "Sarah Mitchell",
+        "role": "Verified Guest",
+        "date": "2 weeks ago",
+        "rating": 5,
+        "initials": "SM",
+        "avatar": "/guest-1.svg"
+      },
+      {
+        "id": "david-wilson",
+        "quote": "Perfect blend of luxury and nature. Highly recommended!",
+        "author": "David Wilson",
+        "role": "Verified Guest",
+        "date": "1 month ago",
+        "rating": 5,
+        "initials": "DW",
+        "avatar": "/guest-2.svg"
+      },
+      {
+        "id": "emily-carter",
+        "quote": "Beautiful resort with top-notch hospitality. We'll be back!",
+        "author": "Emily Carter",
+        "role": "Verified Guest",
+        "date": "1 month ago",
+        "rating": 5,
+        "initials": "EC",
+        "avatar": "/guest-3.svg"
+      },
+      {
+        "id": "james-anderson",
+        "quote": "From the serene spa to the sunset dining, every moment felt magical.",
+        "author": "James Anderson",
+        "role": "Verified Guest",
+        "date": "2 months ago",
+        "rating": 5,
+        "initials": "JA",
+        "avatar": "/guest-4.svg"
+      }
+    ]
+  },
+  "faqContact": {
+    "faq": {
+      "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+      "title": "Have Any Questions?",
+      "subtitle": "Find answers to the most common queries.",
+      "items": [
+        {
+          "id": "check-in-out",
+          "question": "What are the check-in and check-out times?",
+          "answer": "Check-in begins at 2:00 PM and check-out is until 12:00 PM. Early check-in and late check-out are available upon request, subject to availability."
+        },
+        {
+          "id": "breakfast-included",
+          "question": "Is breakfast included?",
+          "answer": "Yes, a complimentary gourmet buffet and à la carte breakfast at our signature restaurant is included with all room and suite reservations."
+        },
+        {
+          "id": "airport-transfers",
+          "question": "Do you offer airport transfers?",
+          "answer": "We provide private luxury chauffeur airport transfers 24/7. Please share your flight details with our concierge at least 24 hours before arrival."
+        },
+        {
+          "id": "cancellation-policy",
+          "question": "What is your cancellation policy?",
+          "answer": "Reservations can be modified or cancelled free of charge up to 48 hours prior to your scheduled check-in date."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "GET IN TOUCH",
+      "title": "Contact Us",
+      "subtitle": "We'd love to hear from you. Reach out anytime.",
+      "phone": "+1 000-000-000",
+      "email": "info@xyz.com",
+      "address": "450 Oceanfront Blvd, Miami Beach, FL 33139, USA",
+      "ctaLabel": "Send Message",
+      "image": {
+        "src": "/contact.webp",
+        "alt": "Grand marble corridor at VistaStay Resort"
+      }
+    }
+  },
+  "footer": {
+    "quickLinksTitle": "Quick Links",
+    "description": "A tranquil retreat where nature, comfort and refined hospitality come together, creating stays and celebrations worth remembering.",
+    "quickLinks": [
+      { "label": "Home", "href": "#home" },
+      { "label": "About", "href": "#about" },
+      { "label": "Rooms", "href": "#rooms" },
+      { "label": "Amenities", "href": "#amenities" },
+      { "label": "Dining", "href": "#dining" },
+      { "label": "FAQ", "href": "#faq" },
+      { "label": "Contact", "href": "#contact" }
+    ],
+    "servicesTitle": "Our Services",
+    "services": [
+      { "label": "Dining", "href": "#dining" },
+      { "label": "Spa & Wellness", "href": "#amenities" },
+      { "label": "Event Hosting", "href": "#contact" },
+      { "label": "Travel Desk", "href": "#contact" },
+      { "label": "Concierge", "href": "#contact" }
+    ],
+    "followUsTitle": "Follow Us",
+    "socials": [
+      { "name": "Facebook", "icon": "facebook", "href": "https://www.facebook.com" },
+      { "name": "Instagram", "icon": "instagram", "href": "https://www.instagram.com" },
+      { "name": "YouTube", "icon": "youtube", "href": "https://www.youtube.com" },
+      { "name": "LinkedIn", "icon": "linkedin", "href": "https://www.linkedin.com" }
+    ],
+    "copyright": "© 2026 VistaStay Hotels & Resorts. All rights reserved.",
+    "poweredBy": {
+      "label": "Powered by",
+      "name": "Lestow",
+      "href": "https://lestow.com"
+    }
+  },
+  "modals": {
+    "booking": {
+      "title": "Reserve Your Stay",
+      "subtitle": "Experience luxury and tranquility at VistaStay Hotels & Resorts.",
+      "checkInLabel": "Check-in Date",
+      "checkOutLabel": "Check-out Date",
+      "guestsLabel": "Guests",
+      "roomLabel": "Room Preference",
+      "nameLabel": "Full Name",
+      "emailLabel": "Email Address",
+      "submitLabel": "Confirm Reservation",
+      "successTitle": "Reservation Request Received",
+      "successMessage": "Thank you for choosing VistaStay. Our concierge team will confirm your booking details shortly via email."
+    },
+    "contact": {
+      "title": "Send Us a Message",
+      "subtitle": "Our hospitality team is available 24/7 to assist with your inquiries.",
+      "nameLabel": "Your Name",
+      "emailLabel": "Email Address",
+      "subjectLabel": "Subject",
+      "messageLabel": "Message",
+      "submitLabel": "Send Message",
+      "successTitle": "Message Sent Successfully",
+      "successMessage": "Thank you for reaching out to VistaStay. We will get back to you within 2 hours."
+    },
+    "dining": {
+      "title": "Signature Dining Venues",
+      "subtitle": "Explore our curated culinary destinations and reserve your table.",
+      "ctaLabel": "Reserve a Table"
+    }
+  }
+}
