@@ -17,7 +17,7 @@ export function WhyChooseUsSection({ content }: WhyChooseUsSectionProps) {
   return (
     <section
       id="why-choose-us"
-      className="relative overflow-hidden bg-gradient-to-b from-[#FAF6EE] via-[#F4ECDC] to-[#FAF6EE] py-18"
+      className="relative overflow-hidden bg-gradient-to-b from-[#FAF6EE] via-[#F4ECDC] to-[#FAF6EE] py-10 sm:py-18"
     >
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8 lg:px-10">
         <div className="mx-auto max-w-3xl text-center">
@@ -44,7 +44,7 @@ export function WhyChooseUsSection({ content }: WhyChooseUsSectionProps) {
           </Reveal>
         </div>
 
-        <div className="mt-16 grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-stretch lg:gap-16">
+        <div className="mt-10 grid grid-cols-1 gap-8 sm:mt-16 sm:gap-12 lg:grid-cols-12 lg:items-stretch lg:gap-16">
           <div className="lg:col-span-7">
             <div className="grid h-full grid-cols-1 gap-px overflow-hidden rounded-3xl border border-[#183622]/15 bg-[#183622]/15 sm:grid-cols-2">
               {content.items.map((item, idx) => (

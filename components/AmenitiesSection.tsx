@@ -24,10 +24,10 @@ export function AmenitiesSection({ content }: AmenitiesSectionProps) {
   return (
     <section
       id="amenities"
-      className="relative overflow-hidden bg-gradient-to-b from-[#FAF6EE] via-[#F3EBDC] to-[#FAF6EE] py-18"
+      className="relative overflow-x-clip bg-gradient-to-b from-[#FAF6EE] via-[#F3EBDC] to-[#FAF6EE] py-10 sm:py-18"
     >
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8 lg:px-10">
-        <div className="grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-20">
+        <div className="grid grid-cols-1 gap-8 sm:gap-14 lg:grid-cols-12 lg:gap-20">
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-28">
               <Reveal>

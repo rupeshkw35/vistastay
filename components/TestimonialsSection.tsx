@@ -37,7 +37,7 @@ export function TestimonialsSection({
   return (
     <section
       id="testimonials"
-      className="relative overflow-hidden bg-gradient-to-b from-[#183622] via-[#142E1D] to-[#183622] py-18"
+      className="relative overflow-hidden bg-gradient-to-b from-[#183622] via-[#142E1D] to-[#183622] py-10 sm:py-18"
     >
       <div className="pointer-events-none absolute left-0 right-0 top-0 z-10 overflow-hidden leading-none">
         <svg
@@ -126,7 +126,7 @@ export function TestimonialsSection({
         </div>
 
         {/* White Review Cards */}
-        <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div className="mt-8 grid grid-cols-1 gap-6 sm:mt-14 md:grid-cols-3">
           {visibleItems.map((item, idx) => (
             <Reveal
               key={`${item.id}-${startIndex}`}

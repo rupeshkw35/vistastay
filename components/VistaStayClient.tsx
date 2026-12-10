@@ -1,7 +1,6 @@
 "use client";
 
-import { useState } from "react";
-import type { RoomItem, SiteContent } from "@/types/content";
+import type { SiteContent } from "@/types/content";
 import { AboutSection } from "./AboutSection";
 import { AmenitiesSection } from "./AmenitiesSection";
 import { ContactSection } from "./ContactSection";
@@ -9,11 +8,6 @@ import { DiningSection } from "./DiningSection";
 import { FaqSection } from "./FaqSection";
 import { FooterSection } from "./FooterSection";
 import { HeroSection } from "./HeroSection";
-import {
-  BookingModal,
-  DiningModal,
-  RoomDetailModal,
-} from "./InteractiveModals";
 import { Navbar } from "./Navbar";
 import { RoomsSection } from "./RoomsSection";
 import { TestimonialsSection } from "./TestimonialsSection";
@@ -24,18 +18,6 @@ interface VistaStayClientProps {
 }
 
 export function VistaStayClient({ content }: VistaStayClientProps) {
-  const [bookingOpen, setBookingOpen] = useState(false);
-  const [bookingRoomName, setBookingRoomName] = useState<string | undefined>(
-    undefined
-  );
-  const [selectedRoom, setSelectedRoom] = useState<RoomItem | null>(null);
-  const [diningOpen, setDiningOpen] = useState(false);
-
-  const openBooking = (roomName?: string) => {
-    setBookingRoomName(roomName);
-    setBookingOpen(true);
-  };
-
   return (
     <div className="flex min-h-screen flex-col bg-[#FAF6EE]">
       <Navbar
@@ -44,10 +26,7 @@ export function VistaStayClient({ content }: VistaStayClientProps) {
       />
 
       <main className="flex-1">
-        <HeroSection
-          content={content.hero}
-          onBookNow={() => openBooking()}
-        />
+        <HeroSection content={content.hero} />
 
         <AboutSection
           content={content.about}
@@ -57,7 +36,6 @@ export function VistaStayClient({ content }: VistaStayClientProps) {
         <RoomsSection
           content={content.rooms}
           decorations={content.site.decorations}
-          // onSelectRoom={(room) => setSelectedRoom(room)}
         />
 
         <AmenitiesSection content={content.amenities} />
@@ -65,7 +43,6 @@ export function VistaStayClient({ content }: VistaStayClientProps) {
         <DiningSection
           content={content.dining}
           decorations={content.site.decorations}
-          onOpenDining={() => setDiningOpen(true)}
         />
 
         <WhyChooseUsSection content={content.whyChooseUs} />
@@ -84,30 +61,6 @@ export function VistaStayClient({ content }: VistaStayClientProps) {
       </main>
 
       <FooterSection site={content.site} content={content.footer} />
-
-      {/* Interactive Modals */}
-      <BookingModal
-        isOpen={bookingOpen}
-        onClose={() => setBookingOpen(false)}
-        modals={content.modals.booking}
-        rooms={content.rooms.items}
-        initialRoomName={bookingRoomName}
-      />
-
-      <RoomDetailModal
-        room={selectedRoom}
-        onClose={() => setSelectedRoom(null)}
-        onBookRoom={(roomName) => openBooking(roomName)}
-        bookLabel={content.header.ctaButton.label}
-      />
-
-      <DiningModal
-        isOpen={diningOpen}
-        onClose={() => setDiningOpen(false)}
-        dining={content.dining}
-        modalCopy={content.modals.dining}
-        onBookTable={() => openBooking()}
-      />
     </div>
   );
 }

@@ -19,7 +19,7 @@ export function RoomsSection({
   return (
     <section
       id="rooms"
-      className="relative overflow-hidden bg-[#FAF6EE] py-20 sm:py-24 lg:py-28"
+      className="relative overflow-hidden bg-[#FAF6EE] py-10 sm:py-24 lg:py-28"
       aria-labelledby="rooms-heading"
     >
       <div className="pointer-events-none absolute inset-x-0 top-12 bottom-0 bg-gradient-to-b from-[#F4ECDC]/60 via-[#F6EFE2]/40 to-transparent" />
@@ -56,7 +56,7 @@ export function RoomsSection({
           </p>
         </Reveal>
 
-        <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-8 grid grid-cols-1 gap-6 sm:mt-14 sm:grid-cols-2 lg:grid-cols-4">
           {content.items.map((room, index) => (
             <Reveal key={room.id} delayMs={index * 90}>
               <a

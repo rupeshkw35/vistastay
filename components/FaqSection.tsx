@@ -28,12 +28,12 @@ export function FaqSection({ content }: FaqSectionProps) {
   return (
     <section
       id="faq"
-      className="relative overflow-hidden bg-[#FAF6EE] py-18 sm:py-22"
+      className="relative overflow-x-clip bg-[#FAF6EE] py-10 sm:py-22"
     >
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8 lg:px-10">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
+        <div className="grid grid-cols-1 gap-8 sm:gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           {/* Left Header Column */}
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-5 lg:sticky lg:top-28">
             <Reveal>
               <div className="flex items-center gap-4">
                 <span className="h-px w-12 bg-[#C99E48]" />

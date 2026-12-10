@@ -14,7 +14,7 @@ export function FooterSection({ site, content }: FooterSectionProps) {
   return (
     <footer
       id="footer"
-      className="relative overflow-hidden bg-gradient-to-b from-[#132B1B] to-[#0E2016] pt-18 pb-8 text-white/85"
+      className="relative overflow-hidden bg-gradient-to-b from-[#132B1B] to-[#0E2016] pt-12 pb-6 text-white/85 sm:pt-18 sm:pb-8"
     >
       <div className="pointer-events-none absolute left-0 top-0 h-px w-full bg-gradient-to-r from-transparent via-[#DFB968]/60 to-transparent" />
       <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#DFB968]/10 blur-3xl" />
@@ -39,7 +39,7 @@ export function FooterSection({ site, content }: FooterSectionProps) {
       </div>
 
       <div className="relative z-10 mx-auto max-w-[1280px] px-5 sm:px-8 lg:px-10">
-        <div className="grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-16">
+        <div className="grid grid-cols-1 gap-10 sm:gap-14 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-5">
             <a href="#home" className="group inline-block">
               <Image
@@ -116,7 +116,7 @@ export function FooterSection({ site, content }: FooterSectionProps) {
           </div>
         </div>
 
-        <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs text-white/55 sm:flex-row">
+        <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-white/55 sm:mt-16 sm:flex-row sm:pt-8">
           <p className="tracking-wide">{content.copyright}</p>
 
           <p className="tracking-wide">

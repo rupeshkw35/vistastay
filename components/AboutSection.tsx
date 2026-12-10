@@ -12,9 +12,9 @@ interface AboutSectionProps {
 
 export function AboutSection({ content, decorations }: AboutSectionProps) {
   return (
-    <section id="about" className="relative overflow-hidden bg-[#FAF6EE] py-16 sm:py-20 lg:py-24">
+    <section id="about" className="relative overflow-hidden bg-[#FAF6EE] py-10 sm:py-20 lg:py-24">
       {/* Subtle decorative palm leaf on left edge */}
-      <div className="pointer-events-none absolute -left-8 top-2 z-0 w-36 sm:w-48 lg:w-56 opacity-90 select-none">
+      <div className="pointer-events-none absolute -left-8 top-2 z-0 hidden w-36 select-none opacity-90 sm:w-48 lg:block lg:w-56">
         <Image
           src={decorations.leafLeft}
           alt=""
@@ -25,7 +25,7 @@ export function AboutSection({ content, decorations }: AboutSectionProps) {
       </div>
 
       <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+        <div className="grid grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Copy */}
           <Reveal className="lg:col-span-5">
             <div className="mb-3 flex items-center gap-3">

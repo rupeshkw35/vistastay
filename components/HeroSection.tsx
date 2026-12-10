@@ -7,10 +7,10 @@ import { ArrowRightIcon, PlayCircleIcon } from "./Icons";
 
 interface HeroSectionProps {
   content: HeroContent;
-  onBookNow: () => void;
+  contactHref?: string;
 }
 
-export function HeroSection({ content, onBookNow }: HeroSectionProps) {
+export function HeroSection({ content, contactHref = "#contact" }: HeroSectionProps) {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -55,7 +55,7 @@ export function HeroSection({ content, onBookNow }: HeroSectionProps) {
       />
 
       {/* Content */}
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-5 pb-28 pt-24 sm:px-8 lg:px-10">
+          <div className="relative z-10 mx-auto w-full max-w-7xl px-5 pb-20 pt-20 sm:px-8 sm:pb-28 sm:pt-24 lg:px-10">
         <div className="max-w-xl">
           {/* Eyebrow */}
           <div {...reveal(100)}>
@@ -93,16 +93,15 @@ export function HeroSection({ content, onBookNow }: HeroSectionProps) {
             className={`mt-10 flex flex-wrap items-center gap-4 ${reveal(550).className}`}
             style={reveal(550).style}
           >
-            <button
-              type="button"
-              onClick={onBookNow}
-              className="btn-gold group inline-flex cursor-pointer items-center gap-3 rounded-full py-3 pl-7 pr-3 text-sm font-semibold text-[#1A160B] shadow-[0_14px_40px_-12px_rgba(223,185,104,0.55)] transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E6C57D]"
+            <a
+              href={contactHref}
+              className="btn-gold group inline-flex items-center gap-3 rounded-full py-3 pl-7 pr-3 text-sm font-semibold text-[#1A160B] shadow-[0_14px_40px_-12px_rgba(223,185,104,0.55)] transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E6C57D]"
             >
               <span>{content.primaryCta.label}</span>
               <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#1A160B]/15 transition-transform duration-300 group-hover:translate-x-0.5">
                 <ArrowRightIcon className="h-3.5 w-3.5" />
               </span>
-            </button>
+            </a>
 
             <a
               href={content.secondaryCta.href}

@@ -30,10 +30,10 @@ export function ContactSection({ content, formCopy }: ContactSectionProps) {
   return (
     <section
       id="contact"
-      className="relative overflow-hidden bg-gradient-to-b from-[#FAF6EE] via-[#F7F0E2] to-[#FAF6EE] py-18 sm:py-22"
+      className="relative overflow-hidden bg-gradient-to-b from-[#FAF6EE] via-[#F7F0E2] to-[#FAF6EE] py-10 sm:py-22"
     >
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8 lg:px-10">
-        <div className="grid grid-cols-1 gap-14 lg:grid-cols-12 lg:items-stretch lg:gap-12">
+        <div className="grid grid-cols-1 gap-8 sm:gap-14 lg:grid-cols-12 lg:items-stretch lg:gap-12">
           {/* Left Column: Contact Info + Framed Image */}
           <div className="flex flex-col justify-between gap-10 lg:col-span-5">
             <div>
